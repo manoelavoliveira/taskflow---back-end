@@ -11,7 +11,7 @@ const authController = {
 
         const usuario = await usuarioModel.buscarPorEmail (email);
         if (!usuario)
-            return res.status(401).json({ erro: 'Credenciais inválidas' });
+            return res.status(401).json({ erro: 'Credenciais inválidas. Verifique o seu e-mail e senha.' });
 
         if (usuario.senha_hash !== senha_hash){
             return res.status(401).json({ erro: 'Credenciais inválidas. Verifique o seu e-mail e senha.' });
