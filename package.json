@@ -7,7 +7,8 @@
     "testv": "jest --runInBand ",
     "dev": "nodemon server.js",
     "start": "node server.js",
-    "postinstall": "prisma generate"
+    "postinstall": "prisma generate",
+    "dev:teste": "node --env-file=.env.test server.js"
   },
   "jest": {
     "setupFiles": ["<rootDir>/tests/setup-env.js"]
